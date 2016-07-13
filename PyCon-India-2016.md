@@ -4,3 +4,4 @@
 - Abhishek Shrivastava (irc: abstatic)
 - Rhitik Bhatt (irc: LambaInsaan)
 - Shaurya Kalia (irc: shauryak_3)
+- Jogender kota (irc: jogender)
