@@ -94,4 +94,5 @@ Below is a list of feeds.
     - "http://abstatic.github.io/feeds/all.rss.xml"
     - "https://sophrosyne3.wordpress.com/feed/"
     - "https://maheshgahlot.wordpress.com/feed/"
+    - "http://abhishekrai.me/feed.xml"
     
