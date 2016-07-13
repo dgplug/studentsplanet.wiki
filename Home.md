@@ -92,3 +92,5 @@ Below is a list of feeds.
     - "https://mitrashubhodeep.wordpress.com/feed/"
     - "http://welinux.blogspot.com/feeds/posts/default"
     - "http://abstatic.github.io/feeds/all.rss.xml"
+    - "https://sophrosyne3.wordpress.com/feed/"
+    
