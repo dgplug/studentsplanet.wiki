@@ -95,4 +95,4 @@ Below is a list of feeds.
     - "https://sophrosyne3.wordpress.com/feed/"
     - "https://maheshgahlot.wordpress.com/feed/"
     - "http://abhishekrai.me/feed.xml"
-    
+    - "http://feeds.feedburner.com/acetakwas_log_tag_planet"
