@@ -7,3 +7,4 @@
 - Jogender kota (irc: jogender)
 - Prashant Jamkhande (irc: PrashantJ)
 - Sahil Joseph (irc : warlord77)
+- Anupama Mandal (irc: Anupama)
