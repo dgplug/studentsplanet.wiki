@@ -15,6 +15,7 @@ Below is a list of feeds.
     - "http://sudhirkhanger.com/category/linux/feed"
     - "http://dahl007.wordpress.com/feed/"
     - "http://qlixxz.wordpress.com/feed/"
+    - "https://madhurimuley.wordpress.com/"
     - "https://maheshgahlot.wordpress.com/blogs/feed/"
     - "https://curiousrohan.wordpress.com/blog/feed/"
     - "http://papiyasen.wordpress.com/feed/"
