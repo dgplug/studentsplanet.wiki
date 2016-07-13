@@ -5,3 +5,4 @@
 - Rhitik Bhatt (irc: LambaInsaan)
 - Shaurya Kalia (irc: shauryak_3)
 - Jogender kota (irc: jogender)
+- Prashant Jamkhande (irc: PrashantJ)
