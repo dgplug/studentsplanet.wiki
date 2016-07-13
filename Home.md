@@ -90,3 +90,4 @@ Below is a list of feeds.
     - "https://vharshblog.wordpress.com/blog/feed/"
     - "https://mitrashubhodeep.wordpress.com/feed/"
     - "http://welinux.blogspot.com/feeds/posts/default"
+    - "http://abstatic.github.io/feeds/all.rss.xml"
