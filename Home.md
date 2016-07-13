@@ -88,3 +88,4 @@ Below is a list of feeds.
     - "https://amankumar119.wordpress.com/blog/feed/"
     - "https://vharshblog.wordpress.com/blog/feed/"
     - "https://mitrashubhodeep.wordpress.com/feed/"
+    - "http://welinux.blogspot.com/feeds/posts/default"
