@@ -3,3 +3,4 @@
 - Kushal Das (irc: kushal)
 - Abhishek Shrivastava (irc: abstatic)
 - Rhitik Bhatt (irc: LambaInsaan)
+- Shaurya Kalia (irc: shauryak_3)
