@@ -48,7 +48,7 @@ Below is a list of feeds.
     - "https://Prashantjamkhande.wordpress.com/feed/"
     - "http://anupama13blog.wordpress.com/feed/"
     - "https://amitcsa.wordpress.com/feed/"
-    - "https://pabitrapati.wordpress.com/feed/"
+    - "https://pabitrap.wordpress.com/feed/"
     - "https://akhileshdhaundiyal.wordpress.com/feed/"
     - "http://abhishekcs10.blogspot.com/feeds/posts/default"
     - "https://anandprakashtandale.wordpress.com/feed/"
