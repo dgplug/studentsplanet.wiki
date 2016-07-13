@@ -15,6 +15,7 @@ Below is a list of feeds.
     - "http://sudhirkhanger.com/category/linux/feed"
     - "http://dahl007.wordpress.com/feed/"
     - "http://qlixxz.wordpress.com/feed/"
+    - "https://curiousrohan.wordpress.com/blog/feed/"
     - "http://papiyasen.wordpress.com/feed/"
     - "http://myopensrc.wordpress.com/feed/"
     - "http://takwas.github.io/meekgeek/feeds/all.atom.xml"
