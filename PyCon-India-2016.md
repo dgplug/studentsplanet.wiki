@@ -2,4 +2,4 @@
 
 - Kushal Das (irc: kushal)
 - Abhishek Shrivastava (irc: abstatic)
-- Harsh Vardhan (irc: vharsh)
+- Rhitik Bhatt (irc: LambaInsaan)
