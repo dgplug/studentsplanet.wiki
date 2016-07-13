@@ -2,3 +2,4 @@
 
 - Kushal Das (irc: kushal)
 - Abhishek Shrivastava (irc: abstatic)
+- Harsh Vardhan (irc: vharsh)
