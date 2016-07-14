@@ -23,4 +23,4 @@
 - Sanyam Khurana (irc: CuriousLearner)
 - Amit Tripathi (irc: amitt001)
 - Rohan Verma (irc: rhnvrm)
-- Abhishek Gupta(irc: abhishekg5)
+- Abhishek Gupta (irc: abhishekg5)
