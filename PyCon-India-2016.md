@@ -22,3 +22,4 @@
 - Snehal Karale (irc: skarale)
 - Sanyam Khurana (irc: CuriousLearner)
 - Amit Tripathi (irc: amitt001)
+- Rohan Verma (irc: rhnvrm)
