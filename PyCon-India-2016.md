@@ -16,3 +16,4 @@
 - Atul Krishna (irc: atultherajput)
 - Farhaan Bukhsh (irc: fhackdroid)
 - Jaysinh Shukla (irc: thebigj)
+- Ganesh Kadam (irc: gkadam)
