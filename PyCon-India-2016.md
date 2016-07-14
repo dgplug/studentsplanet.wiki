@@ -18,3 +18,4 @@
 - Jaysinh Shukla (irc: thebigj)
 - Ganesh Kadam (irc: gkadam)
 - Suraj Narwade (irc: snarwade)
+- Sayan Chowdhury (irc: sayanchowdhury)
