@@ -25,3 +25,4 @@
 - Rohan Verma (irc: rhnvrm)
 - Abhishek Gupta (irc: abhishekg5)
 - Yash Bhardwaj (irc: yash_b)
+- Rahul Bajaj (irc: rahulbajaj)
