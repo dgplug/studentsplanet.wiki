@@ -1,5 +1,5 @@
 ## Who all are coming down?
-
+- Shubham Sharma (irc: top-coder)
 - Kushal Das (irc: kushal)
 - Abhishek Shrivastava (irc: abstatic)
 - Rhitik Bhatt (irc: LambaInsaan)
