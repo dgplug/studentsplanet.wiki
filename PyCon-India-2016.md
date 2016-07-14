@@ -14,3 +14,4 @@
 - Akshay Shipurkar (irc: akshays)
 - Ashutosh Kumar Singh (irc: juggernaut451)
 - Atul Krishna (irc: atultherajput)
+- Farhaan Bukhsh (irc: fhackdroid)
