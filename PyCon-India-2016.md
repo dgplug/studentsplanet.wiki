@@ -11,3 +11,4 @@
 - Rahul Bhattacharjee (irc: rahuldecoded)
 - Sagar Chand Agarwal (irc: sagaragarwal94)
 - Mahendra Yadav (irc: imack)
+- Akshay Shipurkar (irc: akshays)
