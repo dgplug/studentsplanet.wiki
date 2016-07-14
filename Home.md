@@ -99,3 +99,4 @@ Below is a list of feeds.
     - "http://feeds.feedburner.com/acetakwas_log_tag_planet"
     - "https://anushil05.wordpress.com"
     - "https://shrimadhavuk.me/blog/feed.xml"
+    - "https://creativeintelligencespace.wordpress.com/"
