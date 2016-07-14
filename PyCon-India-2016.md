@@ -9,3 +9,4 @@
 - Sahil Joseph (irc : warlord77)
 - Anupama Mandal (irc: Anupama)
 - Rahul Bhattacharjee (irc: rahuldecoded)
+- Sagar Chand Agarwal (irc: sagaragarwal94)
