@@ -17,3 +17,4 @@
 - Farhaan Bukhsh (irc: fhackdroid)
 - Jaysinh Shukla (irc: thebigj)
 - Ganesh Kadam (irc: gkadam)
+- Suraj Narwade (irc: snarwade)
