@@ -20,3 +20,4 @@
 - Suraj Narwade (irc: snarwade)
 - Sayan Chowdhury (irc: sayanchowdhury)
 - Snehal Karale (irc: skarale)
+- Sanyam Khurana (irc: CuriousLearner)
