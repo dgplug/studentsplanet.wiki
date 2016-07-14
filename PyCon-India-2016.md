@@ -15,3 +15,4 @@
 - Ashutosh Kumar Singh (irc: juggernaut451)
 - Atul Krishna (irc: atultherajput)
 - Farhaan Bukhsh (irc: fhackdroid)
+- Jaysinh Shukla (irc: thebigj)
