@@ -32,3 +32,4 @@
 * Soumyo Dey (irc: ace139)
 * Praveen Kumar (irc: praveenkumar)
 * Trishna Guha (irc: trishnag)
+* Gourav Chawla (irc: grepRoot)
