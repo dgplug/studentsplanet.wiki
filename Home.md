@@ -100,3 +100,4 @@ Below is a list of feeds.
     - "https://anushil05.wordpress.com"
     - "https://shrimadhavuk.me/blog/feed.xml"
     - "https://creativeintelligencespace.wordpress.com/"
+    - "https://smdeep.wordpress.com/"
