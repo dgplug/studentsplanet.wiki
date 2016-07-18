@@ -34,3 +34,4 @@
 * Trishna Guha (irc: trishnag)
 * Gourav Chawla (irc: grepRoot)
 * Suraj Deshmukh (irc: surajd)
+* Amol Kahat (irc: akahat)
