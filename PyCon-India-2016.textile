@@ -33,3 +33,4 @@
 * Praveen Kumar (irc: praveenkumar)
 * Trishna Guha (irc: trishnag)
 * Gourav Chawla (irc: grepRoot)
+* Suraj Deshmukh (irc: surajd)
