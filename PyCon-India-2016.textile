@@ -38,3 +38,4 @@
 * Avinash Madhukar (irc: chshbh)
 * Harsh Vardhan (irc: vharsh)
 * Vaibhav Jain (irc: vbhjain)
+* Mahesh Gahlot (irc: mahesh5)
