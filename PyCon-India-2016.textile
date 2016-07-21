@@ -36,3 +36,5 @@
 * Suraj Deshmukh (irc: surajd)
 * Amol Kahat (irc: akahat)
 * Avinash Madhukar (irc: chshbh)
+* Harsh Vardhan (irc: vharsh)
+* Vaibhav Jain (irc: vbhjain)
