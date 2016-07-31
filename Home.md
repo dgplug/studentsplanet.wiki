@@ -89,7 +89,7 @@ Below is a list of feeds.
     - "http://marcosalano.me/feed.xml"
     - "http://ruralphysician.blogspot.com/feeds/posts/default/"
     - "https://amankumar119.wordpress.com/blog/feed/"
-    - "https://vharshblog.wordpress.com/blog/feed/"
+    - "https://thevharsh.wordpress.com/blog/feed/"
     - "https://mitrashubhodeep.wordpress.com/feed/"
     - "http://welinux.blogspot.com/feeds/posts/default"
     - "http://abstatic.github.io/feeds/all.rss.xml"
