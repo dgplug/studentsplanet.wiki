@@ -2,6 +2,7 @@
 
 * Shubham Sharma (irc: top*coder)
 * Kushal Das (irc: kushal)
+* Ratnadeep Debnath (irc: rtnpro)
 * Abhishek Shrivastava (irc: abstatic)
 * Rhitik Bhatt (irc: LambaInsaan)
 * Shaurya Kalia (irc: shauryak_3)
