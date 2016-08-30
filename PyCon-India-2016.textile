@@ -20,6 +20,7 @@
 * Jaysinh Shukla (irc: thebigj)
 * Ganesh Kadam (irc: gkadam)
 * Suraj Narwade (irc: snarwade)
+* Navneet Sharma (irc: navneet)
 * Sayan Chowdhury (irc: sayanchowdhury)
 * Snehal Karale (irc: skarale)
 * Sanyam Khurana (irc: CuriousLearner)
