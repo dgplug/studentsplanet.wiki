@@ -103,3 +103,4 @@ Below is a list of feeds.
     - "https://smdeep.wordpress.com/"
     - "https://blogs.iyogeshjoshi.com/feed"
     - "http://iamnavneet.tech/feed"
+    - "http://mriyamtamuli.ml/feed/"
