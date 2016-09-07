@@ -98,7 +98,6 @@ Below is a list of feeds.
     - "http://abhishekrai.me/feed.xml"
     - "http://feeds.feedburner.com/acetakwas_log_tag_planet"
     - "https://anushil05.wordpress.com"
-    - "https://shrimadhavuk.me/blog/feed.xml"
     - "https://creativeintelligencespace.wordpress.com/"
     - "https://smdeep.wordpress.com/"
     - "https://blogs.iyogeshjoshi.com/feed"
