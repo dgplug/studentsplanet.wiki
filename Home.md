@@ -104,3 +104,4 @@ Below is a list of feeds.
     - "http://iamnavneet.tech/feed"
     - "http://mriyamtamuli.ml/feed/"
     - "https://blog.shrimadhav.uk/feed.xml"
+    - "https://lambainsaan.wordpress.com/feed/"
