@@ -103,5 +103,5 @@ Below is a list of feeds.
     - "https://blogs.iyogeshjoshi.com/feed"
     - "http://iamnavneet.tech/feed"
     - "http://mriyamtamuli.ml/feed/"
-    - "https://blog.shrimadhav.uk/feed.xml"
+    - "https://blog.shrimadhavuk.me/feed.xml"
     - "https://lambainsaan.wordpress.com/feed/"
