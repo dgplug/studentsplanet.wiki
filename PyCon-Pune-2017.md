@@ -1,0 +1,5 @@
+## PyCon Pune attendee list from dgplug.org
+
+Next year we will celebrate 10 years of Summer Training. Please join us for the same during PyCon Pune. Below is a list of people attending PyCon Pune from #dgplug
+
+- kushal 
