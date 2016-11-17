@@ -8,3 +8,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Vivek Anand
 - rahuldecoded
 - Jaysinh Shukla (thebigj)
+- Sanyam Khurana (CuriousLearner)
