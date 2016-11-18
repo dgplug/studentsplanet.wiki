@@ -9,4 +9,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - rahuldecoded
 - Jaysinh Shukla (thebigj)
 - Sanyam Khurana (CuriousLearner)
-- Trishna Guha (trishnag)
+- Sayan Chowdhury (sayan)
