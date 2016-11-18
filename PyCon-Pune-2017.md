@@ -12,3 +12,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Sayan Chowdhury (sayan)
 - Trishna Guha (trishnag)
 - Chandan Kumar
+- Rhitik Bhatt (LambaInsaan)
