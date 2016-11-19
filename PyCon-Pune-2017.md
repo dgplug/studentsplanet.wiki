@@ -16,3 +16,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Prashant Jamkhande (PrashantJ)
 - Rohan Hazra (rohan_h)
 - Mriyam Bikash Tamuli (mbtamuli12)
+- Akash Ganbote (akash)
