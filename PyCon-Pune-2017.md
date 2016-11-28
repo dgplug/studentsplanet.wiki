@@ -23,3 +23,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Atharva Deshmukh (arthar360)
 - Ganesh Kadam (gkadam)
 - Harsh Vardhan (vharsh)
+- Dhriti Shikhar (dhritishikhar)
