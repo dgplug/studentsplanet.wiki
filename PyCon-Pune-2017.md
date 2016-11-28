@@ -10,6 +10,8 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Jaysinh Shukla (thebigj)
 - Sanyam Khurana (CuriousLearner)
 - Sayan Chowdhury (sayan)
+- Ratnadeep Debnath (rtnpro)
+- Sugita Paul (sugita)
 - Trishna Guha (trishnag)
 - Chandan Kumar
 - LambaInsaan
