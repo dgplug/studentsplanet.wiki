@@ -24,3 +24,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Ganesh Kadam (gkadam)
 - Harsh Vardhan (vharsh)
 - Dhriti Shikhar (dhritishikhar)
+- Gunjan (gunjan11)
