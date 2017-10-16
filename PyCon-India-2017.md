@@ -13,3 +13,4 @@
 - Akshay Shipurkar (irc: akshays)
 - Vivek Anand (irc: vivek_)
 - Sanyam Khurana (rc: CuriousLearner)
+- Vipul Gupta (irc: vipulgupta2048)
