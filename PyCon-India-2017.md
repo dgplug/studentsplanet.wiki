@@ -21,3 +21,4 @@
 - Jason Braganza (irc: jasonbraganza)
 - Himanshu Awasthi (irc: joyhimanshu)
 - Ravi charan (irc: RavicharanN)
+- Shashank Kumar (irc: realslimshanky)
