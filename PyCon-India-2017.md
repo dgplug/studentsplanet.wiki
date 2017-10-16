@@ -9,4 +9,4 @@
 - Suraj Narwade (irc: snarwade)
 - Bhavin Gandhi (irc: bhavin192)
 - Sandeep Choudhary (irc: sandeepK)
-- Aniket Uttam (irc: ani)
+- Rahul Bajaj (irc: rabajaj)
