@@ -1,3 +1,4 @@
 ### Who all from the group are attending PyCon India 2017? Please add your name and IRC nickname in the list below.
 
 - Kushal Das (irc: kushal)
+- Shivam Singhal (irc: championshuttler)
