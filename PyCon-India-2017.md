@@ -17,3 +17,4 @@
 - Mohit Bansal (irc: philomath)
 - Atul Krishna (irc: atultherajput)
 - Sandesh Singh Patel (irc: san-D)
+- Krishnanand Rai (irc: knrai)
