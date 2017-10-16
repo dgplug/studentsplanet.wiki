@@ -14,3 +14,4 @@
 - Vivek Anand (irc: vivek_)
 - Sanyam Khurana (rc: CuriousLearner)
 - Vipul Gupta (irc: vipulgupta2048)
+- Mohit Bansal (irc: philomath)
