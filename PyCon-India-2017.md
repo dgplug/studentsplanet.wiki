@@ -22,3 +22,4 @@
 - Himanshu Awasthi (irc: joyhimanshu)
 - Ravi charan (irc: RavicharanN)
 - Shashank Kumar (irc: realslimshanky)
+- Ashwani Kumar Gupta (irc: ashwanig)
