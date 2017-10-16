@@ -3,7 +3,7 @@
 - Kushal Das (irc: kushal)
 - Shivam Singhal (irc: championshuttler)
 - Yash Bhardwaj (irc: yash_b)
-- Devesh Verma (irc: devesh[m]) 
+- Devesh Verma (irc: devesh_verma) 
 - Abhishek Singh (irc: asraisingh)
 - Shivam Sharma (irc: shivams334)
 - Suraj Narwade (irc: snarwade)
