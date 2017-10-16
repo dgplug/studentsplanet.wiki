@@ -10,3 +10,4 @@
 - Bhavin Gandhi (irc: bhavin192)
 - Sandeep Choudhary (irc: sandeepK)
 - Rahul Bajaj (irc: rabajaj)
+- Akshay Shipurkar (irc: akshays)
