@@ -25,3 +25,4 @@ Next year we will celebrate 10 years of Summer Training. Please join us for the 
 - Harsh Vardhan (vharsh)
 - Dhriti Shikhar (dhritishikhar)
 - Gunjan (gunjan11)
+- Rahul Bajaj (rabajaj)
