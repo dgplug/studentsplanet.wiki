@@ -2,3 +2,4 @@
 
 - Kushal Das (irc: kushal)
 - Shivam Singhal (irc: championshuttler)
+- Yash Bhardwaj (irc: yash_b)
