@@ -20,3 +20,4 @@
 - Krishnanand Rai (irc: knrai)
 - Jason Braganza (irc: jasonbraganza)
 - Himanshu Awasthi (irc: joyhimanshu)
+- Ravi charan (irc: RavicharanN)
