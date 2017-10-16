@@ -12,3 +12,4 @@
 - Rahul Bajaj (irc: rabajaj)
 - Akshay Shipurkar (irc: akshays)
 - Vivek Anand (irc: vivek_)
+- Sanyam Khurana (rc: CuriousLearner)
