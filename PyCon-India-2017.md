@@ -24,3 +24,4 @@
 - Shashank Kumar (irc: realslimshanky)
 - Ashwani Kumar Gupta (irc: ashwanig)
 - Gourav Chawla (irc: greproot)
+- Rahul Jha (irc: RJ722)
