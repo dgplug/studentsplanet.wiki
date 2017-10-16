@@ -4,3 +4,4 @@
 - Shivam Singhal (irc: championshuttler)
 - Yash Bhardwaj (irc: yash_b)
 - Devesh Verma (irc: devesh[m]) 
+- Abhishek Singh (irc: asraisingh)
