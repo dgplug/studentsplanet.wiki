@@ -19,3 +19,4 @@
 - Sandesh Singh Patel (irc: san-D)
 - Krishnanand Rai (irc: knrai)
 - Jason Braganza (irc: jasonbraganza)
+- Himanshu Awasthi (irc: joyhimanshu)
