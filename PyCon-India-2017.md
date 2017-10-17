@@ -25,3 +25,4 @@
 - Ashwani Kumar Gupta (irc: ashwanig)
 - Gourav Chawla (irc: greproot)
 - Rahul Jha (irc: RJ722)
+- Saptak Sengupta (irc: saptaks)
