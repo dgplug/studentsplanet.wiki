@@ -26,3 +26,4 @@
 - Gourav Chawla (irc: greproot)
 - Rahul Jha (irc: RJ722)
 - Saptak Sengupta (irc: saptaks)
+- Pradhvan Bisht (irc: cyber_freak)
