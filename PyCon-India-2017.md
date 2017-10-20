@@ -15,6 +15,7 @@
 - Sanyam Khurana (rc: CuriousLearner)
 - Vipul Gupta (irc: vipulgupta2048)
 - Mohit Bansal (irc: philomath)
+- Chaitanya Kukde (irc: ChaKu)
 - Atul Krishna (irc: atultherajput)
 - Sandesh Singh Patel (irc: san-D)
 - Krishnanand Rai (irc: knrai)
