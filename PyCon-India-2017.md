@@ -30,3 +30,4 @@
 - Pradhvan Bisht (irc: cyber_freak) 
 - Santosh Kumar Shaw (irc: santoshShaw)
 - Neha Kandpal (irc: chocos )
+- Shaurya Kalia (irc: shauryak3)
