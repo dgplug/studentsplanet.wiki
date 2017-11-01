@@ -32,3 +32,4 @@
 - Santosh Kumar Shaw (irc: santoshShaw)
 - Neha Kandpal (irc: chocos )
 - Shaurya Kalia (irc: shauryak3)
+- Jaysinh Shukla (irc: thebigj)
