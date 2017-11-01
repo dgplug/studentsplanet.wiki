@@ -33,3 +33,4 @@
 - Neha Kandpal (irc: chocos )
 - Shaurya Kalia (irc: shauryak3)
 - Jaysinh Shukla (irc: thebigj)
+- Anwesha Das (irc: anwesha)
