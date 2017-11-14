@@ -4,3 +4,4 @@
 - Saptak Sengupta, SaptakS, `F13EE59507893D7E2A60DDDFB4A863E36FF55696`
 - Mohit Bansal, philomath
 - Bhavin Gandhi, bhavin192, `5849239E941F0EB2806370BDB45CC40E1735F4A1`
+- Jaysinh Shukla, thebigj
