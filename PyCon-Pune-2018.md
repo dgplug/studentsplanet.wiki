@@ -1,6 +1,6 @@
-## Who all from the group are attending PyCon Pune 2018? Please add your name and IRC nickname and if your gpg fingerprint (if you have it) in the list below.
+## Who all from the group are attending PyCon Pune 2018? Please add your name, IRC nickname and gpg fingerprint (if you have it) in the list below.
 
 - Ashwani Kumar Gupta, ashwanig
-- Saptak Sengupta, SaptakS, F13EE59507893D7E2A60DDDFB4A863E36FF55696
+- Saptak Sengupta, SaptakS, `F13EE59507893D7E2A60DDDFB4A863E36FF55696`
 - Mohit Bansal, philomath
-- Bhavin Gandhi, bhavin192, 5849239E941F0EB2806370BDB45CC40E1735F4A1
+- Bhavin Gandhi, bhavin192, `5849239E941F0EB2806370BDB45CC40E1735F4A1`
