@@ -5,3 +5,4 @@
 - Mohit Bansal, philomath
 - Bhavin Gandhi, bhavin192, `5849239E941F0EB2806370BDB45CC40E1735F4A1`
 - Jaysinh Shukla, thebigj
+- Himanshu Awasthi, joyhimanshu
