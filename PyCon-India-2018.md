@@ -3,3 +3,4 @@
 - Kushal Das (kushal)
 - Saptak Sengupta (saptaks)
 - Sayan Chowdhury (sayan)
+- Jitendra Kumar Tripathi (callowidealist)
