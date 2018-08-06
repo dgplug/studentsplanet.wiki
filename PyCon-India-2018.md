@@ -8,3 +8,4 @@
 - Manav Garg (sigmapie8)
 - Shivam Singhal (championshuttler)
 - Pradhvan Bisht (pradhvan)
+- Pranjal Aswani (aswanipranjal)
