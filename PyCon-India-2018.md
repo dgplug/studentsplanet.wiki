@@ -8,6 +8,7 @@
 - Manav Garg (sigmapie8)
 - Shivam Singhal (championshuttler)
 - Pradhvan Bisht (pradhvan)
+- Mohit Bansal (philomath)
 - Pranjal Aswani (aswanipranjal)
 - Rayan Das (Rayan_)
 - Vipul Gupta (vipulgupta2048) 
