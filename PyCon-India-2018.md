@@ -6,3 +6,4 @@
 - Jitendra Kumar Tripathi (callowidealist)
 - Devesh Verma (devesh_verma)
 - Manav Garg (sigmapie8)
+- Shivam Singhal (championshuttler)
