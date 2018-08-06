@@ -16,3 +16,4 @@
 - Utkarsh Gupta (utkarsh2102)
 - Ashish Kumar Mishra (ash_mishra)
 - Shital Mule(smule_)
+- Muhammad Zeeshan Qazi (mzeeqazi)
