@@ -14,6 +14,7 @@
 - Vipul Gupta (vipulgupta2048) 
 - Rahul Bhattacharjee (rahuldecoded)
 - Utkarsh Gupta (utkarsh2102)
+- Ananyo Maiti (ananyo)
 - Ashish Kumar Mishra (ash_mishra)
 - Shital Mule(smule_)
 - Muhammad Zeeshan Qazi (mzeeqazi)
