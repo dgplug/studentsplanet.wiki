@@ -12,6 +12,7 @@
 - Kuntal Majumder (hellozee)
 - Pranjal Aswani (aswanipranjal)
 - Rayan Das (Rayan_)
+- Bhavin Gandhi (bhavin192)
 - Vipul Gupta (vipulgupta2048) 
 - Rahul Bhattacharjee (rahuldecoded)
 - Utkarsh Gupta (utkarsh2102)
