@@ -9,6 +9,7 @@
 - Shivam Singhal (championshuttler)
 - Pradhvan Bisht (pradhvan)
 - Mohit Bansal (philomath)
+- Kuntal Majumder (hellozee)
 - Pranjal Aswani (aswanipranjal)
 - Rayan Das (Rayan_)
 - Vipul Gupta (vipulgupta2048) 
