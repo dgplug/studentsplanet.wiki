@@ -25,3 +25,4 @@
 - Mahendra Yadav (userimack)
 - Rakshit Airani (\_\__rex___)
 - Vaibhav Kaushik (homuncculus)
+- Naman Bajaj (namanbajaj94)
