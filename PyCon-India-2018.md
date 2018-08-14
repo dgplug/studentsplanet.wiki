@@ -26,3 +26,4 @@
 - Rakshit Airani (\_\__rex___)
 - Vaibhav Kaushik (homuncculus)
 - Naman Bajaj (namanbajaj94)
+- Akshay Gaikwad (akshayg96)
