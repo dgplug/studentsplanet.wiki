@@ -8,4 +8,3 @@
 - Himanshu Awasthi, joyhimanshu
 - Pradhvan Bisht, Pradhvan
 - Utkarsh Gupta, utkarsh2102
-- Piyush Aggarwal, brute4s99
