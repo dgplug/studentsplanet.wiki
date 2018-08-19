@@ -28,3 +28,4 @@
 - Naman Bajaj (namanbajaj94)
 - Akshay Gaikwad (akshayg96)
 - Piyush Aggarwal (brute4s99)
+- Farhaan Bukhsh (fhackdroid)
