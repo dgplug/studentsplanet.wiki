@@ -18,7 +18,7 @@
 - Ashish Kumar Mishra (ash_mishra)
 - Shital Mule(smule_)
 - Muhammad Zeeshan Qazi (mzeeqazi)
-- Aman Verma (nightwarriorxxx)
+- Aman Verma (nightwarrior-xxx)
 - Ananyo Maiti (ananyo)
 - Ronit Baidya (ronit)
 - Bhavin Gandhi (bhavin192)
