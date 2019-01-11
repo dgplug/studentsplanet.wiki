@@ -105,4 +105,4 @@ Below is a list of feeds.
     - "http://mriyamtamuli.ml/feed/"
     - "https://blog.shrimadhavuk.me/feed.xml"
     - "https://lambainsaan.wordpress.com/feed/"
-    - "https://notes.piyush.tech/rss.xml"
+    - "https://journal.piyush.tech/rss.xml"
