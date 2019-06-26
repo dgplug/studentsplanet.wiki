@@ -16,3 +16,5 @@
 - Aman Verma (nightwarrior-xxx)
 - Siddhant N Trivedi (sidntrivedi)
 - Devesh Verma (devesh_verma) 
+- Saptak Sengupta (saptaks)
+- Sayan Chowdhury (sayan)
