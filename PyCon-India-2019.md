@@ -22,3 +22,4 @@
 - Shivam Singhal (championshuttler)
 - Md Salman Ansari (sap143)
 - Manu Shaurya (shaur)
+- Rhitik Bhatt (lambainsaan)
