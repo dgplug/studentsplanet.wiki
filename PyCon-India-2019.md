@@ -19,3 +19,4 @@
 - Saptak Sengupta (saptaks)
 - Sayan Chowdhury (sayan)
 - Bhavin Gandhi (bhavin192)
+- Shivam Singhal (championshuttler)
