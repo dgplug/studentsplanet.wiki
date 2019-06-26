@@ -24,3 +24,4 @@
 - Manu Shaurya (shaur)
 - Rhitik Bhatt (lambainsaan)
 - Kurian Benoy (django_master)
+- Manav Garg (sigmapie8)
