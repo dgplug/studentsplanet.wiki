@@ -35,3 +35,4 @@
 - Sanchit Balchandani (inovizz)
 - Ratan Kulshreshtha (RatanShreshtha)
 - Subhendu Ghosh (subho)
+- Mohit Bansal (philomath)
