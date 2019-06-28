@@ -38,3 +38,4 @@
 - Mohit Bansal (philomath)
 - Aniruddha Basak (aniruddhab)
 - Souvik Haldar (souvikhaldar)
+- Darshna Das (darshna)
