@@ -23,7 +23,7 @@
 - Md Salman Ansari (sap143)
 - Manu Shaurya (shaur)
 - Rhitik Bhatt (lambainsaan)
-- Kurian Benoy (django_master)
+- Kurian Benoy (kurianbenoy)
 - Manav Garg (sigmapie8)
 - Ashish Kumar Mishra (ash_mishra)
 - Piyush Aggarwal (brute4s99)
